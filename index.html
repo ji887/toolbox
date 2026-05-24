@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ToolHub AI - Discover the best AI tools in one place. Browse 500+ AI tools across 50+ categories.">
+    <meta name="keywords" content="AI tools, AI directory, ChatGPT, Midjourney, AI writing, AI image generator">
+    <meta name="author" content="ToolHub AI">
+    <title>ToolHub AI - Discover the Best AI Tools in One Place</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">ToolHub AI</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#categories" class="nav-link">Categories</a></li>
+                <li><a href="#featured" class="nav-link">Featured Tools</a></li>
+                <li><a href="#trending" class="nav-link">Trending</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" title="Toggle dark/light mode">
+                    <span class="theme-icon">🌙</span>
+                </button>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="gradient-blob blob-1"></div>
+            <div class="gradient-blob blob-2"></div>
+            <div class="gradient-blob blob-3"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">Discover The Best AI Tools In One Place</h1>
+            <p class="hero-description">Explore 500+ cutting-edge AI tools across 50+ categories. Find the perfect tool to boost your productivity and creativity.</p>
+            
+            <div class="hero-search">
+                <input type="text" id="searchInput" class="search-input" placeholder="Search AI tools...">
+                <button class="search-btn">🔍</button>
+            </div>
+            
+            <div class="hero-buttons">
+                <a href="#featured" class="btn btn-primary">Explore Tools</a>
+                <button class="btn btn-secondary" id="submitToolBtn">Submit Tool</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories" id="categories">
+        <div class="container">
+            <h2 class="section-title">Browse Categories</h2>
+            <p class="section-subtitle">Find AI tools for every use case</p>
+            <div class="categories-grid">
+                <div class="category-card" data-category="writing">
+                    <div class="category-icon">✍️</div>
+                    <h3>AI Writing Tools</h3>
+                    <p>Write better, faster</p>
+                </div>
+                <div class="category-card" data-category="seo">
+                    <div class="category-icon">📊</div>
+                    <h3>SEO Tools</h3>
+                    <p>Boost your visibility</p>
+                </div>
+                <div class="category-card" data-category="image">
+                    <div class="category-icon">🖼️</div>
+                    <h3>Image Tools</h3>
+                    <p>Create stunning visuals</p>
+                </div>
+                <div class="category-card" data-category="video">
+                    <div class="category-icon">🎥</div>
+                    <h3>Video Tools</h3>
+                    <p>Edit like a pro</p>
+                </div>
+                <div class="category-card" data-category="audio">
+                    <div class="category-icon">🎙️</div>
+                    <h3>Voice & Audio Tools</h3>
+                    <p>Perfect audio production</p>
+                </div>
+                <div class="category-card" data-category="developer">
+                    <div class="category-icon">💻</div>
+                    <h3>Developer Tools</h3>
+                    <p>Code faster and smarter</p>
+                </div>
+                <div class="category-card" data-category="marketing">
+                    <div class="category-icon">📢</div>
+                    <h3>Marketing Tools</h3>
+                    <p>Grow your audience</p>
+                </div>
+                <div class="category-card" data-category="productivity">
+                    <div class="category-icon">⚙️</div>
+                    <h3>Productivity Tools</h3>
+                    <p>Work smarter</p>
+                </div>
+                <div class="category-card" data-category="social">
+                    <div class="category-icon">📱</div>
+                    <h3>Social Media Tools</h3>
+                    <p>Dominate social</p>
+                </div>
+                <div class="category-card" data-category="business">
+                    <div class="category-icon">💼</div>
+                    <h3>Business Tools</h3>
+                    <p>Scale your business</p>
+                </div>
+                <div class="category-card" data-category="education">
+                    <div class="category-icon">🎓</div>
+                    <h3>Education Tools</h3>
+                    <p>Learn and teach better</p>
+                </div>
+                <div class="category-card" data-category="security">
+                    <div class="category-icon">🔒</div>
+                    <h3>Security Tools</h3>
+                    <p>Keep data safe</p>
+                </div>
+                <div class="category-card" data-category="design">
+                    <div class="category-icon">🎨</div>
+                    <h3>Design Tools</h3>
+                    <p>Design anything</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Utilities Hub Section -->
+    <section class="utilities-hub" id="utilitiesHub" style="display: none;">
+        <div class="container">
+            <div class="utility-wrapper">
+                <button class="utility-close-btn" id="utilityCloseBtn" title="Close Utilities">&times;</button>
+                <div class="utility-card">
+                    <div class="utility-card-header">
+                        <h2 class="utility-hub-title" id="utilityHubTitle">⚡ Image Tools Workspace</h2>
+                        <p class="utility-hub-subtitle" id="utilityHubSubtitle">Select a utility tab to start using tools</p>
+                    </div>
+                    <div class="utility-layout">
+                        <!-- Left sidebar for sub-tabs -->
+                        <div class="utility-sidebar">
+                            <div class="utility-tabs" id="utilityTabs">
+                                <!-- Tabs dynamically loaded by JS -->
+                            </div>
+                        </div>
+                        <!-- Right workspace area -->
+                        <div class="utility-workspace" id="utilityWorkspace">
+                            <!-- Injected active utility module -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Featured Tools Section -->
+    <section class="featured-tools" id="featured">
+        <div class="container">
+            <h2 class="section-title">Featured AI Tools</h2>
+            <p class="section-subtitle">Handpicked tools trusted by professionals</p>
+            <div class="tools-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="writing">Writing</button>
+                <button class="filter-btn" data-filter="image">Image</button>
+                <button class="filter-btn" data-filter="video">Video</button>
+                <button class="filter-btn" data-filter="developer">Developer</button>
+                <button class="filter-btn" data-filter="bookmarks" id="bookmarkFilterBtn">❤️ Bookmarks</button>
+            </div>
+            <div class="tools-grid" id="toolsGrid">
+                <!-- Tool cards will be inserted here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Tools Section -->
+    <section class="trending" id="trending">
+        <div class="container">
+            <h2 class="section-title">🔥 Trending Now</h2>
+            <p class="section-subtitle">The hottest AI tools this week</p>
+            <div class="trending-slider" id="trendingSlider">
+                <div class="trending-card" data-tool-name="ChatGPT">
+                    <div class="trending-badge">Trending</div>
+                    <div class="trending-content">
+                        <h3>ChatGPT</h3>
+                        <p>AI Writing & Chat</p>
+                        <div class="trending-stats">
+                            <span>⭐ 4.9</span>
+                            <span>💬 2.5M users</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="trending-card" data-tool-name="Midjourney">
+                    <div class="trending-badge">Trending</div>
+                    <div class="trending-content">
+                        <h3>Midjourney</h3>
+                        <p>AI Image Generation</p>
+                        <div class="trending-stats">
+                            <span>⭐ 4.8</span>
+                            <span>👥 500K users</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="trending-card" data-tool-name="Claude AI">
+                    <div class="trending-badge">Trending</div>
+                    <div class="trending-content">
+                        <h3>Claude AI</h3>
+                        <p>Advanced AI Assistant</p>
+                        <div class="trending-stats">
+                            <span>⭐ 4.9</span>
+                            <span>👥 1M users</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="trending-card" data-tool-name="Gemini AI">
+                    <div class="trending-badge">Trending</div>
+                    <div class="trending-content">
+                        <h3>Gemini AI</h3>
+                        <p>Google's AI Assistant</p>
+                        <div class="trending-stats">
+                            <span>⭐ 4.7</span>
+                            <span>👥 800K users</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="trending-card" data-tool-name="Perplexity AI">
+                    <div class="trending-badge">Trending</div>
+                    <div class="trending-content">
+                        <h3>Perplexity AI</h3>
+                        <p>AI Search Engine</p>
+                        <div class="trending-stats">
+                            <span>⭐ 4.6</span>
+                            <span>👥 300K users</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Tools Section -->
+    <section class="latest-tools">
+        <div class="container">
+            <h2 class="section-title">✨ Latest Added</h2>
+            <p class="section-subtitle">New tools added to the directory</p>
+            <div class="latest-grid">
+                <div class="latest-card" data-tool-name="Suno AI">
+                    <div class="latest-icon">🎵</div>
+                    <h3>Suno AI</h3>
+                    <p>Create music with AI</p>
+                    <span class="badge">Music</span>
+                </div>
+                <div class="latest-card" data-tool-name="HeyGen">
+                    <div class="latest-icon">🎬</div>
+                    <h3>HeyGen</h3>
+                    <p>AI video generation</p>
+                    <span class="badge">Video</span>
+                </div>
+                <div class="latest-card" data-tool-name="Gamma AI">
+                    <div class="latest-icon">📊</div>
+                    <h3>Gamma AI</h3>
+                    <p>Create presentations</p>
+                    <span class="badge">Productivity</span>
+                </div>
+                <div class="latest-card" data-tool-name="Tome AI">
+                    <div class="latest-icon">📝</div>
+                    <h3>Tome AI</h3>
+                    <p>Smart presentations</p>
+                    <span class="badge">Design</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="statistics">
+        <div class="container">
+            <h2 class="section-title">By The Numbers</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3 class="stat-number" data-target="500">0</h3>
+                    <p class="stat-label">AI Tools</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="stat-number" data-target="100">0</h3>
+                    <p class="stat-label">Monthly Users</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="stat-number" data-target="50">0</h3>
+                    <p class="stat-label">Categories</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="stat-number" data-target="1000">0</h3>
+                    <p class="stat-label">Monthly Visits</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Users Say</h2>
+            <p class="section-subtitle">Join thousands of happy users</p>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"ToolHub AI helped me find the perfect tools for my workflow. Saved me hours of research!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JD</div>
+                        <div>
+                            <h4>John Doe</h4>
+                            <p>Content Creator</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"The best AI tools directory I've found. Well-organized and up-to-date with all the latest tools."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SM</div>
+                        <div>
+                            <h4>Sarah Miller</h4>
+                            <p>Designer</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"As a developer, I love having all these AI tools in one place. Makes my job so much easier!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AJ</div>
+                        <div>
+                            <h4>Alex Johnson</h4>
+                            <p>Software Developer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter" id="contact">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay Updated</h2>
+                <p>Get the latest AI tools delivered to your inbox every week</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>About</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#featured">Tools</a></li>
+                        <li><a href="#categories">Categories</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#featured">AI Writing</a></li>
+                        <li><a href="#featured">Image Tools</a></li>
+                        <li><a href="#featured">Video Tools</a></li>
+                        <li><a href="#featured">Developer</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" title="Twitter">𝕏</a>
+                        <a href="#" title="Discord">💬</a>
+                        <a href="#" title="GitHub">🐙</a>
+                        <a href="#" title="Email">✉️</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ToolHub AI. All rights reserved. | Made with ❤️</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Submit Tool Modal -->
+    <div class="modal" id="submitModal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <h2>Submit Your AI Tool</h2>
+            <form id="submitForm">
+                <input type="text" placeholder="Tool Name" required>
+                <input type="url" placeholder="Tool URL" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Tool Description" rows="4" required></textarea>
+                <select required>
+                    <option value="">Select Category</option>
+                    <option value="writing">AI Writing Tools</option>
+                    <option value="seo">SEO Tools</option>
+                    <option value="image">Image Tools</option>
+                    <option value="video">Video Tools</option>
+                    <option value="audio">Voice & Audio Tools</option>
+                    <option value="developer">Developer Tools</option>
+                    <option value="marketing">Marketing Tools</option>
+                    <option value="productivity">Productivity Tools</option>
+                    <option value="social">Social Media Tools</option>
+                    <option value="business">Business Tools</option>
+                    <option value="education">Education Tools</option>
+                    <option value="security">Security Tools</option>
+                    <option value="design">Design Tools</option>
+                </select>
+                <button type="submit" class="btn btn-primary">Submit Tool</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Tool Details Modal -->
+    <div class="modal" id="detailsModal">
+        <div class="modal-content details-modal-content">
+            <button class="modal-close" id="detailsCloseBtn">&times;</button>
+            <div class="details-layout">
+                <!-- Left: Tool Meta -->
+                <div class="details-sidebar">
+                    <div class="details-header">
+                        <div class="details-icon" id="modalToolIcon">🤖</div>
+                        <div class="details-title-area">
+                            <h2 class="details-name" id="modalToolName">ChatGPT</h2>
+                            <span class="details-category-badge" id="modalToolCategory">Writing</span>
+                        </div>
+                    </div>
+                    <div class="details-meta-info">
+                        <div class="details-rating-row">
+                            <span class="details-rating" id="modalToolRating">⭐ 4.9</span>
+                            <button class="bookmark-btn" id="modalBookmarkBtn" title="Bookmark Tool">
+                                <span class="bookmark-icon">🤍</span>
+                            </button>
+                        </div>
+                        <p class="details-desc" id="modalToolDesc">AI-powered conversational assistant for any task.</p>
+                        <div class="details-features">
+                            <h4>Key Features</h4>
+                            <ul id="modalToolFeatures">
+                                <li>Contextual conversation</li>
+                                <li>Code writing & debugging</li>
+                                <li>Creative copywriting</li>
+                            </ul>
+                        </div>
+                        <a href="#" target="_blank" class="btn btn-primary details-visit-btn" id="modalToolLink">Visit Website ↗</a>
+                    </div>
+                </div>
+                <!-- Right: Live Playground -->
+                <div class="details-playground">
+                    <div class="playground-header">
+                        <h3>⚡ Live Playground Simulator</h3>
+                        <span class="playground-status" id="playgroundStatus">Ready</span>
+                    </div>
+                    <div class="playground-body" id="modalPlaygroundBody">
+                        <!-- Dynamic playground container will be injected here based on playgroundType -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notifications Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
